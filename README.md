@@ -29,7 +29,7 @@
 <p>
   <a href="#english">English</a> &nbsp;·&nbsp;
   <a href="#中文">中文简介</a> &nbsp;·&nbsp;
-  <a href="#soarlab-open-source-stack">SOARLAB Open-Source Stack</a> &nbsp;·&nbsp;
+  <a href="#soarlab-space-open-source-stack">SOARLAB Space Open-Source Stack</a> &nbsp;·&nbsp;
   <a href="#citation">Citation</a>
 </p>
 
@@ -79,9 +79,9 @@ A native C++20 simulation core running on NVIDIA Isaac Sim / PhysX brings solar-
 
 ---
 
-<a id="soarlab-open-source-stack"></a>
+<a id="soarlab-space-open-source-stack"></a>
 
-## SOARLAB Open-Source Stack (Late 2026)
+## SOARLAB Space Open-Source Stack (Late 2026)
 
 | Pillar | Repository | Focus |
 | --- | --- | --- |
