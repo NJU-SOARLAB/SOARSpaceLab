@@ -83,6 +83,8 @@ A native C++20 simulation core running on NVIDIA Isaac Sim / PhysX brings solar-
 
 ## SOARLAB Space Open-Source Stack (Late 2026)
 
+> Full stack overview page / 开源全景页: [**www.soar-lab.org/space-stack/**](https://www.soar-lab.org/space-stack/) · [**中文版**](https://www.soar-lab.org/zh/space-stack/)
+
 | Pillar | Repository | Focus |
 | --- | --- | --- |
 | **Perception / 感知** | [**NJU-SOARLAB/D2SLAM2.0**](https://github.com/NJU-SOARLAB/D2SLAM2.0) | Decentralized collaborative visual-inertial-GNSS SLAM on ROS 2 |
